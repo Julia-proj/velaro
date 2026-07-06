@@ -51,3 +51,12 @@ export const SITE = {
   openingHours: 'Mo-Su 08:00-20:00',
   ogLocale: { es: 'es_ES', en: 'en_US', ru: 'ru_RU' } as Record<string, string>,
 } as const;
+
+/**
+ * Build a wa.me link, optionally with a prefilled message so WhatsApp opens
+ * with the text ready to send.
+ */
+export function waLink(message?: string): string {
+  const base = `https://wa.me/${SITE.whatsapp}`;
+  return message ? `${base}?text=${encodeURIComponent(message)}` : base;
+}

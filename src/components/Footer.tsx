@@ -2,7 +2,7 @@
 
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
-import { SITE } from '@/lib/site';
+import { SITE, waLink } from '@/lib/site';
 import styles from './Footer.module.css';
 
 const NAV = ['inicio', 'servicios', 'nosotros', 'trabajos', 'contacto'] as const;
@@ -11,6 +11,7 @@ export default function Footer() {
   const t = useTranslations('footer');
   const tn = useTranslations('nav');
   const tc = useTranslations('contacto');
+  const tCommon = useTranslations('common');
   const year = new Date().getFullYear();
 
   return (
@@ -35,7 +36,7 @@ export default function Footer() {
           <h3>{t('contact')}</h3>
           <a href={`tel:${SITE.phone}`}>{SITE.phoneDisplay}</a>
           <a href={`mailto:${tc('email')}`}>{tc('email')}</a>
-          <a href={`https://wa.me/${SITE.whatsapp}`} target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href={waLink(tCommon('whatsappMessage'))} target="_blank" rel="noopener noreferrer">WhatsApp</a>
         </div>
       </div>
 

@@ -63,7 +63,7 @@ export default function Calculator() {
 
   const waText = useMemo(() => {
     const msg =
-      `Hola Velaro, me gustaría un presupuesto.%0A` +
+      `¡Hola! Me gustaría un presupuesto para una limpieza exterior:%0A` +
       `Superficie: ${t(`surfaces.${surface}`)}%0A` +
       `${isPanels ? 'Paneles' : 'Área'}: ${quantity} ${isPanels ? 'paneles' : 'm²'}%0A` +
       `Urgente: ${urgent ? 'Sí' : 'No'}%0A` +
@@ -150,11 +150,13 @@ export default function Calculator() {
           {/* Result */}
           <aside className={styles.result}>
             <div className={styles.resultGlow} />
-            <span className={styles.resultLabel}>{t('estimateLabel')}</span>
-            <div className={styles.amount}>
-              <AnimatedNumber value={price} />
+            <div className={styles.resultHead}>
+              <span className={styles.resultLabel}>{t('estimateLabel')}</span>
+              <div className={styles.amount}>
+                <AnimatedNumber value={price} />
+              </div>
+              <span className={styles.perJob}>{t('perJob')}</span>
             </div>
-            <span className={styles.perJob}>{t('perJob')}</span>
 
             <a
               href={waText}

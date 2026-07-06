@@ -1,13 +1,15 @@
 'use client';
 
+import { useTranslations } from 'next-intl';
 import { Icon } from './icons';
-import { SITE } from '@/lib/site';
+import { waLink } from '@/lib/site';
 import styles from './FloatingWhatsApp.module.css';
 
 export default function FloatingWhatsApp() {
+  const t = useTranslations('common');
   return (
     <a
-      href={`https://wa.me/${SITE.whatsapp}`}
+      href={waLink(t('whatsappMessage'))}
       target="_blank"
       rel="noopener noreferrer"
       className={styles.fab}

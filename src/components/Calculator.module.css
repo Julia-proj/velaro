@@ -196,6 +196,13 @@
   pointer-events: none;
 }
 
+.resultHead {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
 .resultLabel {
   position: relative;
   font-size: 0.72rem;
@@ -245,5 +252,59 @@
 @media (max-width: 880px) {
   .panel {
     grid-template-columns: 1fr;
+  }
+
+  /* Bigger, finger-friendly targets */
+  .chip {
+    padding: 0.72rem 1.05rem;
+  }
+
+  .segment {
+    padding: 0.85rem 0.6rem;
+  }
+
+  /* Live price stays pinned at the top while you adjust the controls below */
+  .result {
+    order: -1;
+    position: sticky;
+    top: 64px;
+    z-index: 5;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.7rem 1rem;
+    padding: 0.9rem 1.1rem;
+    box-shadow: 0 16px 34px -22px rgba(0, 0, 0, 0.9);
+  }
+
+  .resultHead {
+    flex: 1 1 auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.1rem 0.6rem;
+  }
+
+  .resultLabel {
+    width: 100%;
+  }
+
+  .amount {
+    margin: 0;
+    font-size: clamp(1.85rem, 7vw, 2.4rem);
+  }
+
+  .perJob {
+    display: none;
+  }
+
+  .waBtn {
+    width: auto;
+    flex: 0 0 auto;
+    padding-inline: 1.2rem;
+  }
+
+  .disclaimer {
+    display: none;
   }
 }

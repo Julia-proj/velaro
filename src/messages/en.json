@@ -271,5 +271,8 @@
     "rights": "All rights reserved.",
     "nav": "Navigation",
     "contact": "Contact"
+  },
+  "common": {
+    "whatsappMessage": "Hi! I'd like to book an exterior cleaning. What days do you have available?"
   }
 }

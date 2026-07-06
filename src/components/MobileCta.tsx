@@ -4,11 +4,12 @@ import { useEffect, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import { Icon } from './icons';
-import { SITE } from '@/lib/site';
+import { waLink } from '@/lib/site';
 import styles from './MobileCta.module.css';
 
 export default function MobileCta() {
   const t = useTranslations('hero');
+  const tCommon = useTranslations('common');
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -30,7 +31,7 @@ export default function MobileCta() {
         {t('cta')}
       </Link>
       <a
-        href={`https://wa.me/${SITE.whatsapp}`}
+        href={waLink(tCommon('whatsappMessage'))}
         target="_blank"
         rel="noopener noreferrer"
         className={styles.wa}

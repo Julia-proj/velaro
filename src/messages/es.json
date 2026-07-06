@@ -271,5 +271,8 @@
     "rights": "Todos los derechos reservados.",
     "nav": "Navegación",
     "contact": "Contacto"
+  },
+  "common": {
+    "whatsappMessage": "¡Hola! Me gustaría reservar una limpieza exterior. ¿Qué días tenéis disponibles?"
   }
 }

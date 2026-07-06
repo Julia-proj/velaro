@@ -3,14 +3,14 @@
 import { useTranslations } from 'next-intl';
 import { Reveal } from './Reveal';
 import { Icon } from './icons';
-import { SITE } from '@/lib/site';
+import { SITE, waLink } from '@/lib/site';
 import styles from './Contacto.module.css';
-
-const WHATSAPP = SITE.whatsapp;
 
 export default function Contacto() {
   const t = useTranslations('contacto');
+  const tCommon = useTranslations('common');
   const points = t.raw('points') as string[];
+  const waHref = waLink(tCommon('whatsappMessage'));
 
   return (
     <section id="contacto" className={`section ${styles.section}`}>
@@ -35,7 +35,7 @@ export default function Contacto() {
         <Reveal delay={0.12} className={styles.card}>
           <div className={styles.cardGlow} />
           <a
-            href={`https://wa.me/${WHATSAPP}`}
+            href={waHref}
             target="_blank"
             rel="noopener noreferrer"
             className={`btn btn-primary ${styles.waBtn}`}
@@ -46,7 +46,7 @@ export default function Contacto() {
 
           <div className={styles.channels}>
             <a
-              href={`https://wa.me/${WHATSAPP}`}
+              href={waHref}
               target="_blank"
               rel="noopener noreferrer"
               className={styles.channel}
