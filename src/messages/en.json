@@ -177,28 +177,6 @@
     "urgentValue": "+20 %",
     "note": "The final price depends on the surface to be treated and is confirmed in an on-site assessment."
   },
-  "reseñas": {
-    "kicker": "Reviews",
-    "titleLine1": "What our",
-    "titleAccent": "clients say.",
-    "items": [
-      {
-        "name": "María G.",
-        "location": "Madrid",
-        "text": "The result on the terrace was spectacular. It looked brand new. Very professional and punctual."
-      },
-      {
-        "name": "Carlos R.",
-        "location": "Las Rozas",
-        "text": "They cleaned our façade and solar panels. Friendly service and an impeccable finish."
-      },
-      {
-        "name": "Elena M.",
-        "location": "Pozuelo",
-        "text": "A clear quote from the start, no surprises. The garage looked as good as new."
-      }
-    ]
-  },
   "contacto": {
     "kicker": "Request your quote",
     "titleLine1": "Tell us",

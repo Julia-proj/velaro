@@ -177,28 +177,6 @@
     "urgentValue": "+20 %",
     "note": "El precio final depende de la superficie a tratar y se confirma en una valoración in situ."
   },
-  "reseñas": {
-    "kicker": "Reseñas",
-    "titleLine1": "Lo que dicen",
-    "titleAccent": "nuestros clientes.",
-    "items": [
-      {
-        "name": "María G.",
-        "location": "Madrid",
-        "text": "El resultado en la terraza fue espectacular. Parecía nueva. Muy profesionales y puntuales."
-      },
-      {
-        "name": "Carlos R.",
-        "location": "Las Rozas",
-        "text": "Limpiaron la fachada y las placas solares de casa. Trato cercano y un acabado impecable."
-      },
-      {
-        "name": "Elena M.",
-        "location": "Pozuelo",
-        "text": "Presupuesto claro desde el principio y sin sorpresas. El garaje quedó como el primer día."
-      }
-    ]
-  },
   "contacto": {
     "kicker": "Solicita tu presupuesto",
     "titleLine1": "Cuéntanos",
