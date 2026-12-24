@@ -29,6 +29,10 @@ npm run dev
 
 La web se abre en `http://localhost:3000`.
 
+## Tests
+
+`npm test` comprueba con Vitest el cálculo del precio y que los tres idiomas tienen los mismos textos. GitHub Actions lo ejecuta en cada push.
+
 ## Dónde está cada cosa
 
 | Qué | Dónde |
