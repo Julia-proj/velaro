@@ -1,6 +1,6 @@
 # Velaro
 
-Web de una empresa de limpieza de exteriores en Madrid, publicada en [velaroexterior.es](https://velaroexterior.es).
+Proyecto personal: la web de un negocio de limpieza de exteriores que no está en marcha. Se puede ver en [velaroexterior.es](https://velaroexterior.es).
 
 ![Página de inicio](docs/inicio.jpg)
 
